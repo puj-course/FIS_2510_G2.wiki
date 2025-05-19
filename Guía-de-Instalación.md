@@ -17,3 +17,19 @@ Sigue estos pasos para instalar y ejecutar la plataforma FEED-Back localmente us
 ```bash
 git clone https://github.com/puj-course/fis_2025_g2.git
 cd fis_2025_g2
+
+## 🐳 Ejecutar con Docker Compose 
+docker-compose up --build
+
+## 🧪 Ejecutar pruebas manuales
+
+# Python (Backend)
+cd src/paginaweb/tests
+pytest
+
+# JS (Frontend)
+cd src/paginaweb
+npm install
+npm test
+
+
