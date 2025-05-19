@@ -1,24 +1,56 @@
-FeedBack es una herramienta diseñada para facilitar la toma de decisiones a la hora de hacer compras pertinentes a la canasta familiar en Colombia mediante el uso de modelos de analisis predictivos asistidos por IA que emiten notificaciones personalizadas en tiempo real para mantener al usuario informado. Entre los criterios que FeedBack utiliza para sugerir elecciones al usuario se encuentran:
+# 🧠 Wiki: Plataforma de Predicción y Notificación (FEED-Back)
 
--Precio
+Bienvenido a la documentación oficial del proyecto **FEED-Back**, una plataforma web para predicción de precios de productos de la canasta familiar, automatización de alertas y visualización interactiva.
 
--Origen del producto (Cadena, mercado independiente, etc)
+Este proyecto fue desarrollado como parte del curso FIS_2025 — Grupo 2.
 
--Impacto ambiental
+---
 
--Disponibilidad (Oferta y demanda a corto plazo)
+## 🔗 Índice de Contenidos
 
-Mediante el uso de estas metricas no solo se busca beneficiar al usuario, sino que tambien se busca fomentar la sana competencia en Colombia dando mas visibilidad a pequeños comerciantes y promoviendo una justa oferta de mercado a nivel nacional.
+- [📐 Arquitectura del Sistema](https://github.com/puj-course/fis_2025_g2/wiki/Arquitectura-del-Sistema)
+- [🧪 Guía de Instalación](https://github.com/puj-course/fis_2025_g2/wiki/Guía-de-Instalación)
+- [🖥️ Uso del Sistema](https://github.com/puj-course/fis_2025_g2/wiki/Uso-del-Sistema)
+- [🤖 Entrenamiento del Modelo de IA](https://github.com/puj-course/fis_2025_g2/wiki/Entrenamiento-del-Modelo-IA)
+- [🔁 Flujo CI/CD](https://github.com/puj-course/fis_2025_g2/wiki/Flujo-CI-CD)
 
-FeedBack nace como la propuesta de proyecto para la materia "Fundamentos de Ingenieria de Software" de la Pontificia Universidad Javeriana, que busca cumplir con los objetivos de desarrollo sostenible y el Laudato Si, mientras que en simultaneo se explica y desarrolla el proceso y herramientas de desarrollo de software a nivel profesional.
 
-Los objetivos principales a los que FeedBack aspira a cumplir son los siguientes:
+---
 
--Ciudades y comunidades sostenibles.
+## 🧠 Descripción General
 
--Trabajo decente y crecimiento economico.
+Este sistema combina tecnologías modernas para ofrecer una solución robusta a la predicción de precios en mercados locales y cadenas comerciales:
 
--Hambre cero.
+- **Frontend**: React + Vite
+- **Backend**: FastAPI (Python) y Node.js
+- **Machine Learning**: Modelos de regresión multivariable (MLR)
+- **Scraping automatizado**: Selenium + BeautifulSoup4
+- **Contenedores**: Docker y Docker Compose
+- **Automatización CI/CD**: GitHub Actions
 
--Accion por el clima.
+---
 
+## 📊 Diagramas Clave
+
+### 📦 Despliegue
+![Despliegue](https://raw.githubusercontent.com/puj-course/fis_2025_g2/main/docs/Diagramas/Diagrama%20de%20despliegue.png)
+
+### 🧩 Componentes
+![Componentes](https://raw.githubusercontent.com/puj-course/fis_2025_g2/main/docs/Diagramas/Diagrama%20de%20componentes.png)
+
+### 🧱 Clases
+![Clases](https://raw.githubusercontent.com/puj-course/fis_2025_g2/main/docs/Diagramas/Diagrama%20de%20clases.png)
+
+### 📚 EBC
+![EBC](https://raw.githubusercontent.com/puj-course/fis_2025_g2/main/docs/Diagramas/Diagarma%20EBC.png)
+
+---
+
+## 👥 Equipo
+
+Grupo 2 - FIS 2025  
+Pontificia Universidad Javeriana
+
+---
+
+> 📌 Para más detalles técnicos, visita cualquiera de las secciones enlazadas arriba.
