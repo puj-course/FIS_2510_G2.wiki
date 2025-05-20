@@ -13,6 +13,7 @@ Este proyecto fue desarrollado como parte del curso FIS_2025 — Grupo 2.
 - [🖥️ Uso del Sistema](https://github.com/puj-course/fis_2025_g2/wiki/Uso-del-Sistema)
 - [🤖 Entrenamiento del Modelo de IA](https://github.com/puj-course/fis_2025_g2/wiki/Entrenamiento-del-Modelo-IA)
 - [🔁 Flujo CI/CD](https://github.com/puj-course/fis_2025_g2/wiki/Flujo-CI-CD)
+- [✅ Metricas de Calidad](https://github.com/puj-course/fis_2025_g2/wiki/Metricas-de-Calidad)
 
 
 ---
